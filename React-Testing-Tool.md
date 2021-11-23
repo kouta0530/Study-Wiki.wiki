@@ -1,4 +1,5 @@
 ## 参考文献
+* [React Testing Libraryの使い方](https://qiita.com/ossan-engineer/items/4757d7457fafd44d2d2f)  
 * [ReactComponentのテストについてまとめ](https://qiita.com/putan/items/c43afc15cbdccd28075f)　　
 * [API |Testing Library](https://testing-library.com/docs/react-testing-library/api/#container-1)
 * [Enzyme vs React Testing Library結局どっちがいいのか問題に対する個人的な回答](https://qiita.com/nnishimura/items/521af77125d2b7ad49c5)
