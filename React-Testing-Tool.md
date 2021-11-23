@@ -1,3 +1,13 @@
+## どんなフレームワーク？
+Testing LibraryにReact DOMが対応したテストフレームワーク  
+Testing LibraryはVueとかAngularにも対応するらしいのでつぶしが利きそう...
+
+## インストール
+```
+npm install --save-dev @testing-library/react
+```
+react-create-appでプロジェクトを開始した場合はインストールされている模様  
+
 ## 参考文献
 * [React Testing Libraryの使い方](https://qiita.com/ossan-engineer/items/4757d7457fafd44d2d2f)  
 * [ReactComponentのテストについてまとめ](https://qiita.com/putan/items/c43afc15cbdccd28075f)　　
