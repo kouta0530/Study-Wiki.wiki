@@ -8,6 +8,16 @@ npm install --save-dev @testing-library/react
 ```
 react-create-appでプロジェクトを開始した場合はインストールされている模様  
 
+## render
+```
+const {queryByLabelText, getByLabelText} = render(
+    <CheckboxWithLabel labelOn="On" labelOff="Off" />,
+  );
+```
+コンポーネントやページ(React DOM)をrenderする。  
+renderメソッドはDOM要素を取得するQueryやGet系のメソッド、containerオブジェクトを任意に返すことができる。
+
+
 ## 参考文献
 * [React Testing Libraryの使い方](https://qiita.com/ossan-engineer/items/4757d7457fafd44d2d2f)  
 * [ReactComponentのテストについてまとめ](https://qiita.com/putan/items/c43afc15cbdccd28075f)　　
