@@ -17,6 +17,9 @@ const {queryByLabelText, getByLabelText} = render(
 コンポーネントやページ(React DOM)をrenderする。  
 renderメソッドはDOM要素を取得するQueryやGet系のメソッド、containerオブジェクトを任意に返すことができる。
 
+## container  
+ReactDOM.renderによる処理と同じDOM要素が返される。  
+querySelectorなどで子要素のDOMを取得してテストが可能  
 
 ## 参考文献
 * [React Testing Libraryの使い方](https://qiita.com/ossan-engineer/items/4757d7457fafd44d2d2f)  
