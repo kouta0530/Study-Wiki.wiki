@@ -17,6 +17,27 @@ const {queryByLabelText, getByLabelText} = render(
 コンポーネントやページ(React DOM)をrenderする。  
 renderメソッドはDOM要素を取得するQueryやGet系のメソッド、containerオブジェクトを任意に返すことができる。
 
+## example 
+```
+import userEvent from '@testing-library/user-event';
+import ToDoView from '../components/ToDoView'
+
+test('can add a new todo' () => {
+  const { getByText, getByLabelText } = render(<ToDoView />);
+  const inputField = getByLabelText('ToDo追加:');
+  const submitButton = getByText('送信');
+  userEvent(inputField).type('定例ミーティング');
+  userEvent(submitButton).click(submitButton);
+  expect(getByText('定例ミーティング')).toBeDefined();
+});
+```
+* 手順
+1. renderでDOMを生成
+2. getBy...でDOMを取得  
+3. userEventでクリックや入力処理
+4. expect()で検証 <- ここはJestの処理
+
+
 ## container  
 ReactDOM.renderによる処理と同じDOM要素が返される。  
 querySelectorなどで子要素のDOMを取得してテストが可能  
